@@ -1,0 +1,15 @@
+{
+  "name": "terrastay",
+  "version": "1.0.0",
+  "description": "TerraStay — a single-page Western Ghats cabin guide and stay estimator.",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/stay.test.js tests/server.test.js",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

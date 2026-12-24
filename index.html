@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4F1EA">
+  <title>TerraStay — Off-grid cabins in the Western Ghats</title>
+  <meta name="description" content="Explore three hillside cabins in Wayanad, Coorg and Kodaikanal. Pick your dates, see an itemised estimate and plan a stay in the Western Ghats.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/images/wayanad.webp">
+  <link rel="stylesheet" href="css/site.css">
+  <script defer src="js/stay.js"></script>
+  <script defer src="js/site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h.2m3.8 0h.2m3.8 0h.2"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 28 28"><path d="M1 19h26M5 23h18M7 19a7 7 0 1 1 14 0M14 3v5m-7-3 2 4m12-4-2 4M2 11l3 2m21-2-3 2"/></symbol>
+    <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m1 19 9-15 9 15H1Zm12-10 3-4 7 14h-4M6 11l3 1 2-2 3 2"/></symbol>
+    <symbol id="i-guests" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a7 6 0 0 1 14 0v1m0-15a3.5 3.5 0 0 1 0 6.5m2 2.5a6 6 0 0 1 4 6"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8.5 15.5a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19" r=".8"/></symbol>
+    <symbol id="i-chair" viewBox="0 0 24 24"><path d="M3 3.5 8 15h12M4 20l4-5m7 0 4 5M6 10h10l2 5M3 6l-1 1 3.5 9"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M3 8h14v5a7 6 0 0 1-14 0Zm14 1h2a3 3 0 0 1 0 6h-2M2 21h17M7 5V2m5 3V2"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 5v15m20-1v-5a3 3 0 0 0-3-3H10v5M2 16h20"/><circle cx="6" cy="11" r="2"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M13 2c0 5-8 8-8 13a7 7 0 0 0 14 0c0-4-2-5-2-5s0 2-2 3c2-6-2-11-2-11Zm-1 20c-4-1-3-5 0-8 0 2 6 6 0 8Z"/></symbol>
+    <symbol id="i-meal" viewBox="0 0 24 24"><path d="M3 3v5a4 4 0 0 0 8 0V3M7 3v18M20 3v18m0-18c-3 0-5 5-5 10h5"/></symbol>
+    <symbol id="i-trees" viewBox="0 0 24 24"><path d="M9 2 3 11h3l-5 7h16l-5-7h3L9 2Zm0 16v4m8-11 2-4 4 7h-2l2 4h-4m0 0v3"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand"><img src="assets/mark.svg" alt="" width="52" height="42">TerraStay</a>
+      <nav id="nav" aria-label="Main">
+        <a href="#cabins">Cabins</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#stories">Guest stories</a>
+        <a href="#faqs">FAQs</a>
+      </nav>
+      <a class="btn primary" href="#plan"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg>Reserve a stay</a>
+      <button type="button" class="menu-toggle round" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-label="Cabin highlights" aria-roledescription="carousel">
+      <div class="scenery">
+        <img class="active" src="assets/images/wayanad.webp" alt="A timber cabin and sunlit deck above Wayanad’s misty hills" fetchpriority="high">
+        <img src="assets/images/coorg.webp" alt="A cedar cabin on a coffee estate" aria-hidden="true">
+        <img src="assets/images/kodaikanal.webp" alt="A mountain A-frame among tall pines" aria-hidden="true">
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow season"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg><span id="season">Winter stays now open</span></p>
+          <h1>Find your quiet<br><em>in the hills.</em></h1>
+          <p class="intro">Off-grid cabins tucked into the forests of Wayanad, Coorg and Kodaikanal.</p>
+          <a class="btn light" href="#cabins">Explore cabins <svg class="ic down" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="hero-base">
+          <div class="gallery-controls">
+            <button class="round" aria-label="Previous cabin" data-slide="-1"><svg class="ic back" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <button class="round" aria-label="Next cabin" data-slide="1"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <div class="counter" aria-hidden="true"><span id="slide-number">01</span><span class="track"></span>03</div>
+          </div>
+          <a id="hero-link" href="#plan" aria-live="polite" aria-atomic="true">
+            <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span id="caption">Mistwood, Wayanad</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap cabins section" id="cabins" aria-labelledby="cabins-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow overline">The collection</p>
+          <h2 id="cabins-title">Featured cabins</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter cabins by location"></div>
+      </div>
+      <p class="sr-only" id="results" aria-live="polite"></p>
+      <div class="cards"></div>
+      <noscript>Enable JavaScript to browse the cabins and estimate your stay.</noscript>
+    </section>
+
+    <section id="experiences" class="experiences section" aria-labelledby="exp-title">
+      <div class="wrap split">
+        <div class="exp-visual">
+          <img id="exp-photo" src="assets/images/breakfast.webp" alt="Fresh appam and filter coffee on a deck above the valley" loading="lazy">
+        </div>
+        <div class="experience-list">
+          <p class="eyebrow overline">The experience</p>
+          <h2 id="exp-title">Life at a slower pace</h2>
+          <div class="exp-row">
+            <h3><button aria-expanded="true" aria-controls="meal-copy" data-photo="breakfast" data-alt="Fresh appam and filter coffee on a deck above the valley">
+              <svg class="ic" aria-hidden="true"><use href="#i-meal"/></svg>Farm-to-table meals<svg class="ic toggle" aria-hidden="true"><use href="#i-minus"/></svg>
+            </button></h3>
+            <p id="meal-copy">Wake up to crisp-edged appams, coconut stew and coffee from a nearby estate. Breakfast arrives in a basket at your door.</p>
+          </div>
+          <div class="exp-row">
+            <h3><button aria-expanded="false" aria-controls="trail-copy" data-photo="trail" data-alt="An old stone trail through a sunlit fern forest">
+              <svg class="ic" aria-hidden="true"><use href="#i-trees"/></svg>Forest trails<svg class="ic toggle" aria-hidden="true"><use href="#i-plus"/></svg>
+            </button></h3>
+            <p hidden id="trail-copy">Follow the marked paths from your cabin to the ridge. For a longer walk, join a local guide who knows where the hornbills feed.</p>
+          </div>
+          <div class="exp-row">
+            <h3><button aria-expanded="false" aria-controls="wifi-copy" data-photo="study" data-alt="A wood desk and laptop beside a floor-to-ceiling forest window">
+              <svg class="ic" aria-hidden="true"><use href="#i-wifi"/></svg>High-speed Starlink Wi-Fi<svg class="ic toggle" aria-hidden="true"><use href="#i-plus"/></svg>
+            </button></h3>
+            <p hidden id="wifi-copy">Settle in at a window desk with satellite Wi-Fi and backup power. Heavy rain can interrupt the signal, so leave a little room between calls.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="plan" class="section wrap planner" aria-labelledby="plan-title">
+      <p class="eyebrow overline">Stay estimator</p>
+      <h2 id="plan-title">Plan your stay</h2>
+      <div class="planning-grid">
+        <div class="controls">
+          <label class="field">Cabin
+            <span class="input-shell"><select id="cabin"></select><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></span>
+          </label>
+          <div class="pair">
+            <label class="field">Check-in<input type="date" id="arrival" aria-describedby="date-hint" required></label>
+            <label class="field">Check-out<input type="date" id="departure" aria-describedby="date-hint" required></label>
+          </div>
+          <p id="date-hint" class="hint"></p>
+          <div class="pair">
+            <div class="field"><label for="nights">Nights <small>1–14</small></label>
+              <div class="stepper">
+                <button aria-label="Fewer nights" data-step="nights" data-amount="-1"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
+                <input type="text" inputmode="numeric" pattern="[0-9]+" id="nights" value="2" aria-describedby="count-hint">
+                <button aria-label="More nights" data-step="nights" data-amount="1"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
+              </div>
+            </div>
+            <div class="field"><label for="guests">Guests <small id="capacity"></small></label>
+              <div class="stepper">
+                <button aria-label="Fewer guests" data-step="guests" data-amount="-1"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
+                <input type="text" inputmode="numeric" pattern="[0-9]+" id="guests" value="2" aria-describedby="count-hint">
+                <button aria-label="More guests" data-step="guests" data-amount="1"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
+              </div>
+            </div>
+          </div>
+          <p class="hint" id="count-hint" role="status" hidden></p>
+          <fieldset><legend>Optional add-ons <small>Once per stay</small></legend><div id="extras"></div></fieldset>
+          <p id="closure" class="fine"></p>
+        </div>
+        <aside class="quote" aria-labelledby="quote-title">
+          <div class="quote-head">
+            <img id="quote-image" src="assets/images/deck.webp" alt="" width="98" height="82" loading="lazy">
+            <div><h3 id="quote-title"></h3><p id="quote-location"></p></div>
+          </div>
+          <div class="status" role="status">
+            <p id="availability"></p>
+            <button id="next-date" class="text-action" hidden></button>
+          </div>
+          <div id="price-lines"></div>
+          <div class="total"><span>Estimated total</span><strong id="total" aria-live="polite"></strong></div>
+          <button id="inquire" class="btn primary"><span>Inquire about this stay</span> <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <p class="fine" id="notice"></p>
+        </aside>
+      </div>
+    </section>
+    <section class="stories section" id="stories" aria-labelledby="stories-title">
+      <div class="wrap">
+        <h2 class="eyebrow" id="stories-title">Guest stories</h2>
+        <div aria-live="polite" aria-atomic="true">
+          <figure>
+            <blockquote>“We brought two books each and barely opened them. There was always another cloud rolling through the valley.”</blockquote>
+            <figcaption>Ananya &amp; Dev <span>Mistwood, Wayanad</span></figcaption>
+          </figure>
+          <figure hidden>
+            <blockquote>“I finished my morning calls on the veranda. By lunch, our host had shown us how to pick ripe coffee cherries.”</blockquote>
+            <figcaption>Rohan <span>Pepper Grove, Coorg</span></figcaption>
+          </figure>
+          <figure hidden>
+            <blockquote>“Our daughter claimed the loft before we’d unpacked. She woke us up at six to see the mist between the pines.”</blockquote>
+            <figcaption>Leena &amp; Arjun <span>Pinefold, Kodaikanal</span></figcaption>
+          </figure>
+        </div>
+        <div class="gallery-controls">
+          <button class="round" data-story="-1" aria-label="Previous story"><svg class="ic back" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <span id="story-page" aria-hidden="true">01 / 03</span>
+          <button class="round" data-story="1" aria-label="Next story"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section faq" id="faqs" aria-labelledby="faq-title">
+      <div>
+        <p class="eyebrow overline">House rules &amp; FAQs</p>
+        <h2 id="faq-title">Before you arrive</h2>
+      </div>
+      <div>
+        <details><summary>When can I check in and out?</summary>
+          <p>Check in from 2 pm and check out by 11 am. The last stretch is along an unlit road, so we recommend arriving before sunset.</p>
+        </details>
+        <details><summary>What’s included in the nightly rate?</summary>
+          <p>The rate covers the entire cabin, breakfast for each guest, drinking water, Wi-Fi and access to marked trails. A bonfire dinner and a guided trek are optional extras, charged once per guest.</p>
+        </details>
+        <details><summary>Can I work from the cabin?</summary>
+          <p>Each cabin has a desk, Starlink Wi-Fi and backup power. Mobile reception is patchy, so download directions before you drive up.</p>
+        </details>
+        <details><summary>Are children and pets welcome?</summary>
+          <p>Include children in your guest count and supervise them on the raised decks and steps. Pets need to stay home because the cabins border wildlife habitats.</p>
+        </details>
+        <details><summary>What are the house rules?</summary>
+          <p>Keep noise down between 9 pm and 7 am. No parties, smoking or open fires. Our hosts manage the bonfire and may cancel it in dry or windy weather. Please leave wildlife undisturbed.</p>
+        </details>
+        <details><summary>How do I confirm a stay?</summary>
+          <p>Choose your dates in the <a href="#plan">stay estimator</a> and prepare an inquiry. The calendar shows sample availability. An inquiry does not hold dates or take a payment. The host confirms the price, cancellation terms and availability separately.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="foot-top">
+        <div><p class="eyebrow">Stay inquiries</p><h2>Have a question?</h2></div>
+        <button class="btn light" id="contact">Ask about a stay <svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></button>
+      </div>
+      <div class="foot-base">
+        <a class="brand" href="#top">TerraStay</a>
+        <small>Concept site · Sample stays and guest stories</small>
+        <a class="back-top" href="#top">Back to top <svg class="ic up" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <button class="round dismiss" aria-label="Close inquiry"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <p class="eyebrow overline">TerraStay</p>
+    <h2 id="dialog-title">Stay inquiry</h2>
+    <p id="summary"></p>
+    <form id="contact-form" novalidate>
+      <label class="field">Your name<input name="name" autocomplete="name" required maxlength="80" minlength="2"></label>
+      <label class="field">Gmail address<input type="email" name="email" autocomplete="email" placeholder="you@gmail.com" required maxlength="150" aria-describedby="form-error"></label>
+      <label class="field">Message <span class="sr-only">(optional)</span><textarea name="message" rows="3" maxlength="600" placeholder="Questions, dietary needs or arrival plans (optional)"></textarea></label>
+      <p id="form-info" class="fine"></p>
+      <p id="form-error" role="alert"></p>
+      <button class="btn primary" id="submit">Prepare inquiry</button>
+    </form>
+    <div id="outcome" hidden>
+      <p id="outcome-note" role="status"></p>
+      <textarea id="draft" aria-label="Inquiry draft" rows="8" readonly></textarea>
+      <div class="draft-actions">
+        <button class="btn primary" id="copy">Copy inquiry</button>
+        <a class="btn line" id="mail">Open email app <svg class="ic" aria-hidden="true"><use href="#i-diagonal"/></svg></a>
+      </div>
+      <button class="text-action" id="edit">Edit details</button>
+    </div>
+  </dialog>
+</body>
+</html>
